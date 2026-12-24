@@ -86,6 +86,12 @@
       "icon": "assets/Buff/11003.png"
     },
     {
+      "id": 11004,
+      "name": "不倒翁七転八起",
+      "description": "制作料理时有20%概率返还食材，烹饪时间降低20%，剩余$a秒",
+      "icon": "assets/Buff/11004.png"
+    },
+    {
       "id": 10001,
       "name": "丰穣结界",
       "description": "新制作的料理附加「饱腹」，原本饱腹的料理立即完成；「清酒」标签的酒水数量变为无限。剩余$a秒",
@@ -28295,6 +28301,22 @@
       "name": "七色虹花冠",
       "description": "饱含生命力，盛放着的花冠，缠绕的水晶挂饰反射着七色的虹光，美轮美奂。\n愿她永远如这花冠般澄澈而美丽，散发无穷的、崭新的生机。",
       "spritePath": "assets/Item/10006.png"
+    }
+  ],
+  "decorations": [
+    {
+      "id": 11000,
+      "name": "达摩雪雪",
+      "description": "雪雪和舞舞一起设计的吉祥物，放在店里就会带来好运。\n营业时每当出现黑暗料理，获得30秒「不倒翁七転八起」：制作料理时有20%概率返还食材，烹饪时间降低20%。再次触发时刷新持续时间。",
+      "spritePath": "assets/Decoration/11000.png",
+      "implementation": "DarumaYukiyuki"
+    },
+    {
+      "id": 11001,
+      "name": "小鸽子挂坠",
+      "description": "舞曾经一直挂在裙子上的白鸽挂件。\n白天移动速度提高0.12；营业时移动速度、伙伴工作效率和伙伴移动速度提高20%。",
+      "spritePath": "assets/Decoration/11001.png",
+      "implementation": "DovePendant"
     }
   ],
   "eventNodes": [
